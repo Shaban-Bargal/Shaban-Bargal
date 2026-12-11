@@ -23,34 +23,34 @@ Full-stack developer building complete web products. React and Tailwind on the f
 
 <table>
   <tr>
-    <td width="270" valign="top">
+    <td width="33%" valign="top">
       <a href="https://e-commerce-website-nu-fawn.vercel.app"><img src="assets/project-ecommerce.png?v=2" width="260" alt="MERN Stack E-Commerce Website"></a>
       <br>
       <b>MERN Stack E-Commerce Website</b>
       <br>
-      <sub>Full-stack store with login, admin dashboard, cart and product management</sub>
+      <sub>Grocery store with cart, login and admin dashboard</sub>
       <br><br>
       <sub>MongoDB · Express · React · Node</sub>
       <br><br>
       <a href="https://e-commerce-website-nu-fawn.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/e-commerce-website">Code</a>
     </td>
-    <td width="270" valign="top">
+    <td width="33%" valign="top">
       <a href="https://shaban-bargal.github.io/Coders-Gym/"><img src="assets/project-coders-gym.png?v=2" width="260" alt="Coders Gym"></a>
       <br>
       <b>Coders Gym</b>
       <br>
-      <sub>Animated landing page with reusable components and a modern UI</sub>
+      <sub>Animated landing page with reusable components</sub>
       <br><br>
       <sub>React · Framer Motion</sub>
       <br><br>
       <a href="https://shaban-bargal.github.io/Coders-Gym/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/Coders-Gym">Code</a>
     </td>
-    <td width="270" valign="top">
+    <td width="33%" valign="top">
       <a href="https://shaban-bargal.github.io/To-Do-List-App/"><img src="assets/project-todo.png?v=2" width="260" alt="React To-Do List App"></a>
       <br>
       <b>React To-Do List App</b>
       <br>
-      <sub>Add, edit, delete and complete tasks, with state in React hooks</sub>
+      <sub>Add, edit, delete and complete tasks with React hooks</sub>
       <br><br>
       <sub>React · Hooks</sub>
       <br><br>
