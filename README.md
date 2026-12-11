@@ -23,7 +23,7 @@ Full-stack developer building complete web products. React and Tailwind on the f
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td valign="top">
       <a href="https://e-commerce-website-nu-fawn.vercel.app"><img src="assets/project-ecommerce.png?v=2" width="260" alt="MERN Stack E-Commerce Website"></a>
       <br>
       <b>MERN Stack E-Commerce Website</b>
@@ -34,7 +34,7 @@ Full-stack developer building complete web products. React and Tailwind on the f
       <br><br>
       <a href="https://e-commerce-website-nu-fawn.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/e-commerce-website">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
       <a href="https://shaban-bargal.github.io/Coders-Gym/"><img src="assets/project-coders-gym.png?v=2" width="260" alt="Coders Gym"></a>
       <br>
       <b>Coders Gym</b>
@@ -45,7 +45,7 @@ Full-stack developer building complete web products. React and Tailwind on the f
       <br><br>
       <a href="https://shaban-bargal.github.io/Coders-Gym/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/Coders-Gym">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
       <a href="https://shaban-bargal.github.io/To-Do-List-App/"><img src="assets/project-todo.png?v=2" width="260" alt="React To-Do List App"></a>
       <br>
       <b>React To-Do List App</b>
