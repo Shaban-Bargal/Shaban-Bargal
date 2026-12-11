@@ -1,13 +1,11 @@
 <h1 align="center">Shaban Bargal</h1>
-<p align="center"><b>Full Stack Developer</b> &middot; Alexandria, Egypt</p>
+<p align="center"><b>Full Stack Developer</b></p>
 
 Third-year IT student building full-stack web applications: React on the front end, Node.js, Express and MongoDB on the back end, and I am learning ASP.NET Core. I like taking an app from an empty folder to something people can sign into, use and pay through.
 
 ## Education
 
-**Bachelor of Information Technology**<br>
-Borg El Arab Technological University, Borg El Arab, Alexandria, Egypt<br>
-10/2023 to Present &middot; Grade: 3.7
+**Bachelor of Information Technology**, Borg El Arab Technological University &middot; 10/2023 to Present
 
 ## Skills
 
