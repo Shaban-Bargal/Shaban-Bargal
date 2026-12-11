@@ -3,7 +3,7 @@
 Third-year Information Technology student at Borg El Arab Technological University, building full-stack web apps with the MERN stack: MongoDB, Express, React and Node.js.
 
 - Currently learning ASP.NET Core and TypeScript
-- Looking for junior MERN / full-stack roles and internships
+- Looking for junior full-stack roles and internships
 - Portfolio: https://my-protfolio-sand-alpha.vercel.app
 - CV (PDF): https://my-protfolio-sand-alpha.vercel.app/My-CV.pdf
 - Location: Alexandria, Egypt
