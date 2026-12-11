@@ -1,11 +1,7 @@
 <h1 align="center">Shaban Bargal</h1>
 <p align="center"><b>Full Stack Developer</b></p>
 
-Third-year IT student building full-stack web applications: React on the front end, Node.js, Express and MongoDB on the back end, and I am learning ASP.NET Core. I like taking an app from an empty folder to something people can sign into, use and pay through.
-
-## Education
-
-**Bachelor of Information Technology**, Borg El Arab Technological University &middot; 10/2023 to Present
+Full-stack developer building complete web products: React and Tailwind on the front end, Node.js, Express and MongoDB on the back end, with JWT auth, REST APIs and payment flows. I ship what I build: deployed, documented, and usable by someone other than me. Currently working in C# and ASP.NET Core.
 
 ## Skills
 
@@ -38,6 +34,10 @@ Also on GitHub, not on the CV yet: [GMS-desctop](https://github.com/Shaban-Barga
 - Node.js, Express and MongoDB &middot; Digital Egypt (DEBI)
 - Front-End Development Level 1 &middot; Borg El Arab University
 - Front-End Development Level 2 &middot; Borg El Arab University
+
+## Education
+
+**Bachelor of Information Technology**, Borg El Arab Technological University &middot; 10/2023 to Present
 
 ## Currently learning
 
