@@ -1,7 +1,7 @@
 <h1 align="center">Shaban Bargal</h1>
 <p align="center"><b>Full Stack Developer</b></p>
 
-Full-stack developer building complete web products: React and Tailwind on the front end, Node.js, Express and MongoDB on the back end, with JWT auth, REST APIs and payment flows. I ship what I build: deployed, documented, and usable by someone other than me.
+Full-stack developer building complete web products. React and Tailwind on the front end, Node.js, Express and MongoDB on the back end, including authentication, REST APIs and payments. Everything I publish is deployed, documented and open to try.
 
 ## Skills
 
