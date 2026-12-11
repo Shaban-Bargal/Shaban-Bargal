@@ -27,8 +27,6 @@ Full-stack developer building complete web products: React and Tailwind on the f
 | [Coders Gym](https://github.com/Shaban-Bargal/Coders-Gym) | Responsive landing page with smooth animations, reusable components and a modern UI | React.js, Framer Motion | [Demo](https://shaban-bargal.github.io/Coders-Gym/) |
 | [React To-Do List App](https://github.com/Shaban-Bargal/To-Do-List-App) | Add, edit, delete and mark tasks completed, with state managed by React hooks and a layout that works on every screen size | React.js, React hooks | [Demo](https://shaban-bargal.github.io/To-Do-List-App/) |
 
-Also on GitHub, not on the CV yet: [GMS-desctop](https://github.com/Shaban-Bargal/GMS-desctop), a Windows desktop app for running a small gym (C++/CLI, WinForms, MySQL), and [TodoApi-RazorPages](https://github.com/Shaban-Bargal/TodoApi-RazorPages), a task and project manager built with ASP.NET Core, EF Core and a Razor Pages UI.
-
 ## Certificates
 
 - Node.js, Express and MongoDB &middot; Digital Egypt (DEBI)
