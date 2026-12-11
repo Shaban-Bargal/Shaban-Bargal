@@ -1,7 +1,7 @@
 <h1 align="center">Shaban Bargal</h1>
 <p align="center"><b>Full Stack Developer</b></p>
 
-Full-stack developer building complete web products: React and Tailwind on the front end, Node.js, Express and MongoDB on the back end, with JWT auth, REST APIs and payment flows. I ship what I build: deployed, documented, and usable by someone other than me. Currently working in C# and ASP.NET Core.
+Full-stack developer building complete web products: React and Tailwind on the front end, Node.js, Express and MongoDB on the back end, with JWT auth, REST APIs and payment flows. I ship what I build: deployed, documented, and usable by someone other than me.
 
 ## Skills
 
@@ -37,11 +37,7 @@ Also on GitHub, not on the CV yet: [GMS-desctop](https://github.com/Shaban-Barga
 
 ## Education
 
-**Bachelor of Information Technology**, Borg El Arab Technological University &middot; 10/2023 to Present
-
-## Currently learning
-
-ASP.NET Core and .NET: Razor Pages, Entity Framework Core and SQL Server. TodoApi-RazorPages is where I am practising it.
+**Bachelor of Information Technology**, Borg El Arab Technological University
 
 ## Contact
 
@@ -49,5 +45,3 @@ ASP.NET Core and .NET: Razor Pages, Entity Framework Core and SQL Server. TodoAp
 - Portfolio: https://my-protfolio-sand-alpha.vercel.app
 - LinkedIn: https://www.linkedin.com/in/shaban-bargal-10021b310
 - GitHub: https://github.com/Shaban-Bargal
-
-Arabic (native) &middot; English (intermediate)
