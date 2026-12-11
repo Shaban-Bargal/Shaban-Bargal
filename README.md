@@ -21,11 +21,43 @@ Full-stack developer building complete web products. React and Tailwind on the f
 
 ## Projects
 
-| Project | What it does | Stack | Live |
-| --- | --- | --- | --- |
-| [MERN Stack E-Commerce Website](https://github.com/Shaban-Bargal/e-commerce-website) | Full-stack store with user authentication (login and register), an admin dashboard and product management, a shopping cart, and a responsive layout on every device | MongoDB, Express.js, React.js, Node.js | [Demo](https://e-commerce-website-nu-fawn.vercel.app) |
-| [Coders Gym](https://github.com/Shaban-Bargal/Coders-Gym) | Responsive landing page with smooth animations, reusable components and a modern UI | React.js, Framer Motion | [Demo](https://shaban-bargal.github.io/Coders-Gym/) |
-| [React To-Do List App](https://github.com/Shaban-Bargal/To-Do-List-App) | Add, edit, delete and mark tasks completed, with state managed by React hooks and a layout that works on every screen size | React.js, React hooks | [Demo](https://shaban-bargal.github.io/To-Do-List-App/) |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://e-commerce-website-nu-fawn.vercel.app"><img src="assets/project-ecommerce.png" width="260" alt="MERN Stack E-Commerce Website"></a>
+      <br>
+      <b>MERN Stack E-Commerce Website</b>
+      <br>
+      <sub>Full-stack store with login, admin dashboard, cart and product management</sub>
+      <br><br>
+      <sub>MongoDB · Express · React · Node</sub>
+      <br><br>
+      <a href="https://e-commerce-website-nu-fawn.vercel.app"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/e-commerce-website">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://shaban-bargal.github.io/Coders-Gym/"><img src="assets/project-coders-gym.png" width="260" alt="Coders Gym"></a>
+      <br>
+      <b>Coders Gym</b>
+      <br>
+      <sub>Animated landing page with reusable components and a modern UI</sub>
+      <br><br>
+      <sub>React · Framer Motion</sub>
+      <br><br>
+      <a href="https://shaban-bargal.github.io/Coders-Gym/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/Coders-Gym">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://shaban-bargal.github.io/To-Do-List-App/"><img src="assets/project-todo.png" width="260" alt="React To-Do List App"></a>
+      <br>
+      <b>React To-Do List App</b>
+      <br>
+      <sub>Add, edit, delete and complete tasks, with state in React hooks</sub>
+      <br><br>
+      <sub>React · Hooks</sub>
+      <br><br>
+      <a href="https://shaban-bargal.github.io/To-Do-List-App/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shaban-Bargal/To-Do-List-App">Code</a>
+    </td>
+  </tr>
+</table>
 
 ## Education
 
