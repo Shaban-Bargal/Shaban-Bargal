@@ -27,12 +27,6 @@ Full-stack developer building complete web products: React and Tailwind on the f
 | [Coders Gym](https://github.com/Shaban-Bargal/Coders-Gym) | Responsive landing page with smooth animations, reusable components and a modern UI | React.js, Framer Motion | [Demo](https://shaban-bargal.github.io/Coders-Gym/) |
 | [React To-Do List App](https://github.com/Shaban-Bargal/To-Do-List-App) | Add, edit, delete and mark tasks completed, with state managed by React hooks and a layout that works on every screen size | React.js, React hooks | [Demo](https://shaban-bargal.github.io/To-Do-List-App/) |
 
-## Certificates
-
-- Node.js, Express and MongoDB &middot; Digital Egypt (DEBI)
-- Front-End Development Level 1 &middot; Borg El Arab University
-- Front-End Development Level 2 &middot; Borg El Arab University
-
 ## Education
 
 **Bachelor of Information Technology**, Borg El Arab Technological University
