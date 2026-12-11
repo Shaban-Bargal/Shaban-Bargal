@@ -36,4 +36,3 @@ Full-stack developer building complete web products. React and Tailwind on the f
 - Email: shabanpargal20@gmail.com
 - Portfolio: https://my-protfolio-sand-alpha.vercel.app
 - LinkedIn: https://www.linkedin.com/in/shaban-bargal-10021b310
-- GitHub: https://github.com/Shaban-Bargal
